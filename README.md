@@ -64,6 +64,6 @@ Data cleaning, exploratory data analysis, CTEs, window functions and ranking que
 
 ## Author
 
-**Sofia Ati Allah**
+**SOFIA ATI ALLAH**
 Computer Science and Technology, Nanjing University of Information Science and Technology
 [GitHub](https://github.com/ATIALLAHSOFIA)
